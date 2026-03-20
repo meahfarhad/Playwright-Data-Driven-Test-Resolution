@@ -1,0 +1,8 @@
+﻿[
+  { "id": "TC1", "app": "Web Application", "task": "Implement user authentication", "column": "To Do", "tags": ["Feature", "High Priority"] },
+  { "id": "TC2", "app": "Web Application", "task": "Fix navigation bug", "column": "To Do", "tags": ["Bug"] },
+  { "id": "TC3", "app": "Web Application", "task": "Design system updates", "column": "In Progress", "tags": ["Design"] },
+  { "id": "TC4", "app": "Mobile Application", "task": "Push notification system", "column": "To Do", "tags": ["Feature"] },
+  { "id": "TC5", "app": "Mobile Application", "task": "Offline mode", "column": "In Progress", "tags": ["Feature", "High Priority"] },
+  { "id": "TC6", "app": "Mobile Application", "task": "App icon design", "column": "Done", "tags": ["Design"] }
+]
